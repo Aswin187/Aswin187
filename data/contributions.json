@@ -1,6 +1,6 @@
 {
  "user": "Aswin187",
- "fetched_at": "2026-11-27T16:48:40+00:00",
+ "fetched_at": "2026-11-28T15:40:11+00:00",
  "days": [
   {
    "date": "2025-11-23",
@@ -1849,20 +1849,25 @@
   },
   {
    "date": "2026-11-27",
+   "count": 1,
+   "level": 4
+  },
+  {
+   "date": "2026-11-28",
    "count": 0,
    "level": 0
   }
  ],
  "stats": {
-  "total": 42,
-  "current_streak": 28,
-  "longest_streak": 28,
+  "total": 43,
+  "current_streak": 29,
+  "longest_streak": 29,
   "best_day": {
    "date": "2026-03-21",
    "count": 2,
    "level": 4
   },
-  "active_days": 38,
+  "active_days": 39,
   "monthly": {
    "2025-11": 0,
    "2025-12": 0,
@@ -1876,7 +1881,7 @@
    "2026-08": 3,
    "2026-09": 0,
    "2026-10": 3,
-   "2026-11": 26
+   "2026-11": 27
   }
  }
 }
