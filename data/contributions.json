@@ -1,42 +1,7 @@
 {
  "user": "Aswin187",
- "fetched_at": "2026-11-28T15:40:11+00:00",
+ "fetched_at": "2026-11-29T15:41:24+00:00",
  "days": [
-  {
-   "date": "2025-11-23",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-24",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-25",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-26",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-27",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-28",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-29",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-11-30",
    "count": 0,
@@ -1854,20 +1819,25 @@
   },
   {
    "date": "2026-11-28",
+   "count": 1,
+   "level": 4
+  },
+  {
+   "date": "2026-11-29",
    "count": 0,
    "level": 0
   }
  ],
  "stats": {
-  "total": 43,
-  "current_streak": 29,
-  "longest_streak": 29,
+  "total": 44,
+  "current_streak": 30,
+  "longest_streak": 30,
   "best_day": {
    "date": "2026-03-21",
    "count": 2,
    "level": 4
   },
-  "active_days": 39,
+  "active_days": 40,
   "monthly": {
    "2025-11": 0,
    "2025-12": 0,
@@ -1881,7 +1851,7 @@
    "2026-08": 3,
    "2026-09": 0,
    "2026-10": 3,
-   "2026-11": 27
+   "2026-11": 28
   }
  }
 }
